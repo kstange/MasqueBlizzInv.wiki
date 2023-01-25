@@ -1,1 +1,3 @@
-Welcome to the MasqueBlizzInv wiki!
+# Masque Blizzard Inventory Documentation
+
+There's no documentation here at the moment, other than [[Release Notes]].
