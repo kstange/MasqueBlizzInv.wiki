@@ -1,3 +1,8 @@
+# Version 10.0.5.1
+
+* Added support for Classic Era 1.14.3
+* Added missing Open Mail Letter Button to Mail group
+
 # Version 10.0.5.0
 
 * Updated for Retail 10.0.5
