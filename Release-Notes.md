@@ -1,3 +1,5 @@
+This page contains the full release history for Masque Blizzard Inventory from initial release to present.
+
 # Version 10.0.5.1
 
 * Added support for Classic Era 1.14.3
