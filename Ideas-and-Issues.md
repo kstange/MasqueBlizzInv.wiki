@@ -8,7 +8,7 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 
 ## Known Issues to Be Fixed
 
-* Masque does not handle Item buttons with Checked textures, will be fixed by Masque in 10.0.6
+* Masque does not handle Item buttons with Checked textures -- will be fixed by Masque in 10.0.6; no changes needed here
 * No known issues at the moment
 
 ## Submitting Ideas
