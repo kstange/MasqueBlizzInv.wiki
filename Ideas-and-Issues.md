@@ -19,6 +19,6 @@ If you'd like to submit something for consideration for this addon, please submi
 
 If the ideas are related to action bar buttons and ability buttons, please see my other addon [Masque Blizzard Bars](/kstange/MasqueBlizzBars).  The same caveats apply there.
 
-Another author is already maintaining support for Blizzard buff buttons worth checking out: [Masque Skinner: Blizz Buffs](/ascott18/Masque-Skinner-Blizz-Buffs).
+Another author is already maintaining support for Blizzard buff buttons worth checking out: [Masque Skinner: Blizz Buffs](/ascott18/Masque-Skinner-Blizz-Buffs).  Any overlap with that addon is out of scope here to avoid any conflicts.
 
 If you use an addon you want to work with Masque, please reach out to that addon's author directly about adding support.  It's pretty easy to do!
