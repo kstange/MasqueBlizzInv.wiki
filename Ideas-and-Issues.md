@@ -7,6 +7,10 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 * Option to set a distinct bag background color depending on the bag type (reagent, bank, backpack, etc) to help distinguish them and complement the skin of choice.
 * Option to set a custom colored region behind item groups in various frames, for example a red frame behind the guild bank items, where the black background would normally appear.
 
+## Impractical Ideas Not Under Consideration
+
+* Transmog Frame, Collections Frame support -- item buttons have overlays and border art that would conflict with skins
+
 ## Known Issues to Be Fixed
 
 * Masque does not handle Item buttons with Checked textures -- will be fixed by Masque in 10.0.6; no changes needed here
