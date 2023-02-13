@@ -3,6 +3,7 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 ## Ideas Under Consideration
 
 * Merchant Frame support -- skin the items appearing on the vendor, buy back slots, and show/hide the default slot artwork.
+* Character Frame support -- skin equipped items and equipment flyout buttons on the equipment manager.
 * Option to set a distinct bag background color depending on the bag type (reagent, bank, backpack, etc) to help distinguish them and complement the skin of choice.
 * Option to set a custom colored region behind item groups in various frames, for example a red frame behind the guild bank items, where the black background would normally appear.
 
