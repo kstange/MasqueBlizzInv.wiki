@@ -1,4 +1,4 @@
-This page contains ideas for Masque Blizzard Inventory that may be implemented in the future.  The inclusion of an idea here does not mean it will be implemented.
+This page contains ideas for Masque Blizzard Inventory that may be implemented in the future, as well as known bugs that are intended to be fixed.  The inclusion of an idea here does not mean it will be implemented.
 
 ## Ideas Under Consideration
 
