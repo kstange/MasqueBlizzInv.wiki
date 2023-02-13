@@ -2,9 +2,9 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 
 ## Ideas Under Consideration
 
-* Options to set a distinct bag color for bags depending on its type (reagent) or item categorization.
-* Options to set a custom colored region behind items in various frames, for example a red frame behind the guild bank icons.
-* Merchant UI support, skinning item buttons for items appearing on the vendor.
+* Merchant Frame support -- skin the items appearing on the vendor, buy back slots, and show/hide the default slot artwork.
+* Option to set a distinct bag background color depending on the bag type (reagent, bank, backpack, etc) to help distinguish them and complement the skin of choice.
+* Option to set a custom colored region behind item groups in various frames, for example a red frame behind the guild bank items, where the black background would normally appear.
 
 ## Known Issues to Be Fixed
 
