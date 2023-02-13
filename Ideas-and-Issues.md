@@ -13,7 +13,7 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 
 ## Submitting Ideas
 
-Ideas for inclusion in Masque Blizzard Inventory must be related to the appearance of Masque buttons on inventory elements supported by this addon, or additional elements that are arguably related to inventory.  This means that changes that help make supported buttons look better on the base UI will be considered.  Reskinning of frames, layout changes, custom textures, and modifications of frame behavior will not be considered for this addon.
+Ideas for inclusion in Masque Blizzard Inventory must be related to the appearance of Masque buttons on inventory elements supported by this addon, or supporting new types of buttons that are arguably related to inventory.  This means that changes that help make supported buttons look better on the base UI will be considered.  Reskinning of frames, layout changes, custom textures, and modifications of frame behavior will not be considered for this addon.
 
 If you'd like to submit something for consideration for this addon, please submit an [Issue](/kstange/MasqueBlizzInv/issues).
 
