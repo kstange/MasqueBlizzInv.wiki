@@ -9,7 +9,7 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 
 ## Ideas Not Under Consideration
 
-* Inventory-related frames that would not support skinning well due to art that would conflict with skins leaving few reasonably skinnable buttons
+* Inventory-related frames that would not work well due to art that would conflict with skins or very few skinnable buttons
   * Transmog Frame
   * Upgrade Frame
   * Collections Frame
