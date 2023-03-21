@@ -1,5 +1,9 @@
 This page contains the full release history for Masque Blizzard Inventory from initial release to present.
 
+# Version 10.0.7.0
+
+* Updated for Retail 10.0.7
+
 # Version 10.0.5.2
 
 * Added options to hide slot artwork in Retail for Bank, Guild Bank, Reagent Bank, Void Storage, and Mail
