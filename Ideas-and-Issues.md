@@ -2,8 +2,9 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 
 ## Planned
 
-* Merchant Frame support -- Show/hide the default slot artwork.
-* Character Frame support -- Show/hide the default slot artwork and flyout background.
+* Merchant Frame -- Show/hide the default slot artwork.
+* Character Frame -- Show/hide the default slot artwork and flyout background.
+* Inspect Character Frame -- Show/hide the default slot artwork.
 
 ## Long Shots
 
