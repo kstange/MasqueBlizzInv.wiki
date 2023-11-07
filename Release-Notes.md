@@ -1,5 +1,9 @@
 This page contains the full release history for Masque Blizzard Inventory from initial release to present.
 
+# Version 10.2.0.0
+
+* Updated for Retail 10.2.0
+
 # Version 10.1.7.1
 
 * Updated for Wrath Classic 3.4.3
