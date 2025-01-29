@@ -1,5 +1,11 @@
 This page contains the full release history for Masque Blizzard Inventory from initial release to present.
 
+# Version 11.1.0.0
+
+- Updated TOC for Retail 11.1.0 (PTR)
+- Updated TOC for Classic Era 1.15.6
+- Updated TOC for Cataclysm Classic 4.4.2 (PTR)
+
 # Version 11.0.7.0
 
 - Updated TOC for Retail 11.0.7
