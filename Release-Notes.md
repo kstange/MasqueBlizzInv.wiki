@@ -1,5 +1,9 @@
 This page contains the full release history for Masque Blizzard Inventory from initial release to present.
 
+# Version 11.1.0.1
+
+- Added ruRU (Russian) translation from ZamestoTV
+
 # Version 11.1.0.0
 
 - Updated TOC for Retail 11.1.0 (PTR)
