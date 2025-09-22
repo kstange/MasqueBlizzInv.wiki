@@ -1,5 +1,10 @@
 This page contains the full release history for Masque Blizzard Inventory from initial release to present.
 
+# Version 11.2.5.0
+
+- Updated TOC for Pandaria Classic 5.5.1
+- Updated TOC for Retail 11.2.5
+
 # Version 11.2.0.1
 
 - Added support for the Retail Bank refresh in 11.2.0
