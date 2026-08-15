@@ -1,3 +1,7 @@
-# Masque Blizzard Inventory Documentation
+# Masque Blizzard Inventory Information
 
-There's no documentation here at the moment, other than [[Release Notes]] and [[Ideas and Issues]].
+Welcome! Please take a look at the links below for more details about Masque Blizzard Inventory:
+
+- [[Release Notes]] - Full history of all releases of this addon
+- [[Known Issues]] - Issues that are known to me, including notes about whether they are fixable
+- [[Planned Features and Ideas]] - Notes about features I intend to implement eventually and some that I don't
