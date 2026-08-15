@@ -20,10 +20,6 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
   * Auction House Frame
   * Profession Frames
 
-## Known Issues to Be Fixed
-
-* No known issues at the moment
-
 ## Submitting Ideas
 
 Ideas for inclusion in Masque Blizzard Inventory must be related to the appearance of Masque buttons on inventory elements supported by this addon, or supporting new types of buttons that are arguably related to inventory.  Changes that help make supported buttons look better on the base UI will be considered.  Reskinning of frames, layout changes, custom textures, and modifications of frame behavior will not be considered.  Modification of frame behavior means adding new functionality that doesn't exist in the base UI.  If skinning breaks an existing function of the UI, it counts as a bug and should be fixed if possible.
