@@ -6,6 +6,12 @@ This page contains ideas for Masque Blizzard Inventory that may be implemented i
 * Character Frame -- Show/hide the default slot artwork.
 * Inspect Character Frame -- Show/hide the default slot artwork.
 
+## To Do for Forever
+
+* Add an option for each bag type and the bag bar to hide the slot artwork that appears in empty slots
+* Properly test the guild bank
+* Validate all the recent changes don't break anything in other clients
+
 ## Long Shots
 
 * Option to set a distinct bag background color depending on the bag type (reagent, bank, backpack, etc) to help distinguish them and complement the skin of choice.
