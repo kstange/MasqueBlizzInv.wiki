@@ -1,5 +1,13 @@
 This page contains the full release history for Masque Blizzard Inventory from initial release to present.
 
+# Version 12.1.5.1
+
+- Added compatibility with all existing supported containers in Forever
+  - Note: I haven't been able to test the Guild Bank, but it looks to be the same as Retail, so it probably works. If it doesn't, I'll fix it when I get access to one.
+- Added support for the new Bank UI in Forever
+- Removed unused Reagent Bank, Void Storage, and pre-11.2.0 Warband Bank support
+- Updated TOC for Forever 1.60.1 (beta)
+
 # Version 12.1.5.0
 
 - Updated TOC for Retail 12.1.5 (PTR)
