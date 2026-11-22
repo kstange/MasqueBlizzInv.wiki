@@ -1,5 +1,10 @@
 This page contains the full release history for Masque Blizzard Inventory from initial release to present.
 
+# Version 12.1.7.0
+
+- Added compatibility with Retail 12.1.7
+- Updated TOC for Retail 12.1.7
+
 # Version 12.1.5.2
 
 - Changed how Hide Slots works for the Combined Backpack to hopefully prevent errors trying to use items from bags
