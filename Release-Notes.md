@@ -1,5 +1,10 @@
 This page contains the full release history for Masque Blizzard Inventory from initial release to present.
 
+# Version 12.1.7.1
+
+- Removed the Hide Slots option for the Combined Backpack on Retail because it no longer behaves differently from other bags
+  - Note: Your Masque skin may provide a Backdrop you can enable if you prefer seeing slot artwork
+
 # Version 12.1.7.0
 
 - Added compatibility with Retail 12.1.7
